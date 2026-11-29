@@ -1,74 +1,93 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="title" content="Spherical Mapping">
-<title>Spherical Mapping</title>
-<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-38577526-1"></script>
-<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'UA-38577526-1');</script>
-</head>
-<body class="antialiased font-sans">
-
-<div class="container mx-auto p-5">
-
-  <div class="text-center">
-      <h2 class="text-3xl font-bold">Mapping Two-Dimensional Plots to a Spherical Surface using Elliptical Grid Mapping</h2>
-      <div class="flex justify-center text-lg mt-3 space-x-4"> 
-        <div><a href="http://naokita.xyz" class="text-blue-600">Naoki Kita</a><sup>1,2</sup></div>
-        <div>Grégoire Cliquet<sup>3</sup></div>
-        <div><a href="http://www.jaist.ac.jp/~miyata/">Kazunori Miyata</a><sup>1</sup></div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <title>Mapping Two-Dimensional Plots to a Spherical Surface using Elliptical Grid Mapping · Naoki Kita</title>
+    <meta content="Naoki Kita, Shinshu University. Computational design, fabrication and geometric puzzle design." name="description"/>
+    <link href="../../assets/site.css" rel="stylesheet"/>
+    <script defer="" src="../../assets/figures.js"></script>
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-38577526-1"></script>
+    <script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'UA-38577526-1');</script>
+  </head>
+  <body class="edition ledger detail ledger-2026 option-standard" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="frame">
+        <a class="identity" href="../../index.html"><i aria-hidden="true" class="sign"></i>Research portfolio</a>
+        <nav aria-label="Site navigation">
+          <a href="../../index.html#projects">Projects</a>
+          <a href="../../index.html#publications">Publications</a>
+          <a href="../../index.html#activities">Activities</a>
+        </nav>
       </div>
-      <ul class="text-center affiliation text-lg">
-        <li><sup>1</sup> <a href="https://www.jaist.ac.jp/english/">Japan Advanced Institute of Science and Technology</a></li>
-        <li><sup>2</sup> <a href="https://www.tuat.ac.jp/en/">Tokyo University of Agriculture and Technology</a></li>
-        <li><sup>3</sup> <a href="https://www.lecolededesign.com/">L´École de Design Nantes-Atlantique</a></li>
-      </ul>
-      <p class="mt-3">CVM 2020</p>
-      <img src="teaser.png" alt="teaser image" class="mt-5 mx-auto w-full h-auto" loading="lazy">
-  </div>
-
-  <div>
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Abstract</h2>
-      <span class="text-lg mt-3 block">
-        Visual cryptography (VC) is an encryption technique for hiding a secret image in distributed and shared images (referred to as shares). VC schemes are employed to encrypt multiple images as meaningless, noisy patterns or meaningful images. However, decrypting multiple secret images using a unique share is difficult with traditional VC. We propose an approach to hide multiple images in meaningful shares. We can decrypt multiple images simultaneously using a common share, which we refer to as a magic sheet. The magic sheet decrypts multiple secret images depending on a given share. The shares are printed on transparencies, and decryption is performed by physically superimposing the transparencies. We evaluate the proposed method using binary, grayscale, and color images.
-      </span>
-    </section>
-
-    <section class="mt-10">
-        <h2 class="text-2xl font-bold">Results</h2>
-        <div class="mt-5">
-          <img src="results/result_sphere.png" alt="Spherical mapping results" class="w-full h-auto" loading="lazy">
+    </header>
+    <main class="frame paper" id="main">
+      <nav aria-label="Breadcrumb" class="crumb">
+        <a href="../../index.html#projects">Research Projects</a>
+      </nav>
+      <header class="paper-title">
+        <p class="paper-venue">Graphical Models (CVM 2020)</p>
+        <h1>Mapping Two-Dimensional Plots to a Spherical Surface using Elliptical Grid Mapping</h1>
+        <div class="paper-info">
+          <div>
+            <div>
+              <a href="../../index.html">Naoki Kita</a>
+              <sup>1,2</sup>
+            </div>
+            <div>Grégoire Cliquet<sup>3</sup></div>
+            <div>
+              <a href="http://www.jaist.ac.jp/~miyata/">Kazunori Miyata</a>
+              <sup>1</sup>
+            </div>
+          </div>
+          <ul>
+            <li><sup>1</sup> <a href="https://www.jaist.ac.jp/english/">Japan Advanced Institute of Science and Technology</a></li>
+            <li><sup>2</sup> <a href="https://www.tuat.ac.jp/en/">Tokyo University of Agriculture and Technology</a></li>
+            <li><sup>3</sup> <a href="https://www.lecolededesign.com/">L´École de Design Nantes-Atlantique</a></li>
+          </ul>
+          <p>CVM 2020</p>
         </div>
-        <div class="mt-5">
-          <img src="results/result_mnist.png" alt="MNIST visualization" class="w-full h-auto" loading="lazy">
+      </header>
+      <figure class="mount">
+        <a aria-label="Enlarge image: Two-dimensional plots mapped onto spheres" class="enlarge" href="teaser.png"><img alt="Two-dimensional plots mapped onto spheres" decoding="async" height="410" loading="eager" src="../../assets/media/SphericalMapping-teaser.webp" width="1280"/></a>
+      </figure>
+      <section class="paper-section">
+        <h2>Abstract</h2>
+        <div class="paper-body">
+          <p>In this paper, we present a technique that maps 2D plots to a spherical surface. We project 2D plots as large as possible while minimizing distortions. To accomplish this projection, we employ elliptical grid mapping, which maps points on a cube to those on a sphere. To determine the largest projection from points on the 2D plot to the cube, we find the largest projection inside an unfolded cube pattern. The unfolded cube is then folded to construct a cube, and the projected 2D plot is mapped to a spherical surface. We consider all unfolding patterns of a cube and determine the optimal pattern for the projection. We apply the proposed mapping to high-dimensional data visualizations. Since the technique maps a plot to a spherical surface surrounding the user, and this covers a wider range of the user’s field of view, our mapping provides an immersive experience to users.</p>
         </div>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Links</h2>
-      <span class="text-lg mt-3 block">
-        <ul>
-          <li><a href="https://doi.org/10.1016/j.gmod.2020.101067" class="text-blue-600">DOI</a></li>
-          <li><a href="SphericalMapping_cvm2020.pdf" class="text-blue-600">Paper (Author's version, 12.7 MB)</a></li>
-        </ul>
-      </span>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Acknowledgements</h2>
-      <span class="text-lg mt-3 block">
-        This work was supported by JSPS KAKENHI Grant number 19K24338.
-      </span>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Bibtex</h2>
-      <span class="text-lg mt-3 block">
-        <pre>
+      </section>
+      <section class="paper-section" id="results">
+        <h2>Results</h2>
+        <div class="paper-body">
+          <figure class="mount">
+            <a aria-label="Enlarge image: Spherical mapping results" class="enlarge" href="results/result_sphere.png"><img alt="Spherical mapping results" decoding="async" height="291" loading="lazy" src="../../assets/media/SphericalMapping-result_sphere.webp" width="1280"/></a>
+          </figure>
+          <figure class="mount">
+            <a aria-label="Enlarge image: MNIST visualization" class="enlarge" href="results/result_mnist.png"><img alt="MNIST visualization" decoding="async" height="292" loading="lazy" src="../../assets/media/SphericalMapping-result_mnist.webp" width="1280"/></a>
+          </figure>
+        </div>
+      </section>
+      <section class="paper-section">
+        <h2>Links</h2>
+        <div class="paper-body">
+          <ul>
+            <li><a href="https://doi.org/10.1016/j.gmod.2020.101067">DOI</a></li>
+            <li><a href="SphericalMapping_cvm2020.pdf">Paper (Author's version, 12.7 MB)</a></li>
+          </ul>
+        </div>
+      </section>
+      <section class="paper-section">
+        <h2>Acknowledgements</h2>
+        <div class="paper-body">
+          <p>This work was supported by JSPS KAKENHI Grant number 19K24338.</p>
+        </div>
+      </section>
+      <section class="paper-section">
+        <h2>Bibtex</h2>
+        <div class="paper-body">
+          <pre>
 @article{KITA2020101067,
   title = "Mapping two-dimensional plots to a spherical surface using elliptical grid mapping",
   journal = "Graphical Models",
@@ -82,13 +101,18 @@
   keywords = "Mapping technique, Layout optimization, Data visualization, Virtual reality",
 }
         </pre>
-      </span>
-    </section>
-  </div>
-
-</div>
-<footer class="mt-20 border-t py-5 text-center">
-<p class="text-gray-600">Copyright &copy; Naoki Kita All rights reserved.</p>
-</footer>
-</body>
+        </div>
+      </section>
+      <a class="return" href="../../index.html#project-SphericalMapping">All research projects</a>
+    </main>
+    <dialog aria-label="Enlarged research figure" class="figure-view">
+      <form method="dialog">
+        <button autofocus="" type="submit">Close image</button>
+      </form>
+      <img alt="" class="enlarged"/>
+    </dialog>
+    <footer class="frame">
+      <span>Copyright © Naoki Kita All rights reserved.</span>
+    </footer>
+  </body>
 </html>

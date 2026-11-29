@@ -1,76 +1,95 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="title" content="Cube Art">
-<title>Cube Art</title>
-<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-38577526-1"></script>
-<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'UA-38577526-1');</script>
-</head>
-<body class="antialiased font-sans">
-
-<div class="container mx-auto p-5">
-
-  <div class="text-center">
-      <h2 class="text-3xl font-bold">Cube Art</h2>
-      <div class="flex justify-center text-lg mt-3 space-x-4"> 
-        <div><a href="http://naokita.xyz" class="text-blue-600">Naoki Kita</a><sup>†</sup></div>
-        <div><a href="http://www.jaist.ac.jp/~miyata/">Kazunori Miyata</a><sup>†</sup></div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <title>Cube Art · Naoki Kita</title>
+    <meta content="Naoki Kita, Shinshu University. Computational design, fabrication and geometric puzzle design." name="description"/>
+    <link href="../../assets/site.css" rel="stylesheet"/>
+    <script defer="" src="../../assets/figures.js"></script>
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-38577526-1"></script>
+    <script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'UA-38577526-1');</script>
+  </head>
+  <body class="edition ledger detail ledger-2026 option-standard" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="frame">
+        <a class="identity" href="../../index.html"><i aria-hidden="true" class="sign"></i>Research portfolio</a>
+        <nav aria-label="Site navigation">
+          <a href="../../index.html#projects">Projects</a>
+          <a href="../../index.html#publications">Publications</a>
+          <a href="../../index.html#activities">Activities</a>
+        </nav>
       </div>
-      <ul class="text-center affiliation text-lg">
-        <li><sup>†</sup> Japan Advanced Institute of Science and Technology</li>
-      </ul>
-      <p class="mt-3">SIGGRAPH Asia 2016 Posters</p>
-      <img src="teaser.png" alt="teaser image" class="mt-5 mx-auto w-full h-auto" loading="lazy">
-  </div>
-
-  <div>
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Abstract</h2>
-      <span class="text-lg mt-3 block">
-        In this study, we propose Cube Art, a representation of a 3D model assembled from same cubes. Here the term same is defined as two cubes that are regarded as the same, in that they can be rotated in space such that the textures (or the Dice numbers) on the corresponding sides become equal. Since such a cubic model lacks most of original geometric properties, the model has poorer expressive- ness than the original one. To enhance the resulting shading to be more expressive, each cube needs to be properly positioned such that the textures on each face of the cube approximate the shading of the original models. The goal of this study is to determine the positioning of each cube so that the textures on each face of the cubes best approximate the original shading model under face visibility constraints of the model’s orthogonal directions. We measure the similarities between each face’s texture of the cubes and the textures resulting from the orthogonal projections onto a hexahedron of the original shading model for each cube position, and choose the best cube position. Our results show that properly rotated cubes enhance the perception of the shading and its aesthetics.
-      </span>
-    </section>
-
-    <section class="mt-10">
-        <h2 class="text-2xl font-bold">Results</h2>
-        <div class="mt-5">
-          <img src="results/results.png" alt="Results" class="w-full h-auto">
+    </header>
+    <main class="frame paper" id="main">
+      <nav aria-label="Breadcrumb" class="crumb">
+        <a href="../../index.html#projects">Research Projects</a>
+      </nav>
+      <header class="paper-title">
+        <p class="paper-venue">SIGGRAPH Asia 2016 Posters</p>
+        <h1>Cube Art</h1>
+        <div class="paper-info">
+          <div>
+            <div>
+              <a href="../../index.html">Naoki Kita</a>
+              <sup>†</sup>
+            </div>
+            <div>
+              <a href="http://www.jaist.ac.jp/~miyata/">Kazunori Miyata</a>
+              <sup>†</sup>
+            </div>
+          </div>
+          <ul>
+            <li><sup>†</sup> Japan Advanced Institute of Science and Technology</li>
+          </ul>
+          <p>SIGGRAPH Asia 2016 Posters</p>
         </div>
-        <div class="mt-5">
-          <img src="results/dice_dragon.png" alt="Dice Art (Dragon)" class="w-full h-auto" loading="lazy">
+      </header>
+      <figure class="mount">
+        <a aria-label="Enlarge image: Two rabbits constructed from cubes, one using dice" class="enlarge" href="teaser.png"><img alt="Two rabbits constructed from cubes, one using dice" decoding="async" height="264" loading="eager" src="../../assets/media/CubeArt-teaser.webp" width="1280"/></a>
+      </figure>
+      <section class="paper-section">
+        <h2>Abstract</h2>
+        <div class="paper-body">
+          <p>In this study, we propose Cube Art, a representation of a 3D model assembled from same cubes. Here the term same is defined as two cubes that are regarded as the same, in that they can be rotated in space such that the textures (or the Dice numbers) on the corresponding sides become equal. Since such a cubic model lacks most of original geometric properties, the model has poorer expressive- ness than the original one. To enhance the resulting shading to be more expressive, each cube needs to be properly positioned such that the textures on each face of the cube approximate the shading of the original models. The goal of this study is to determine the positioning of each cube so that the textures on each face of the cubes best approximate the original shading model under face visibility constraints of the model’s orthogonal directions. We measure the similarities between each face’s texture of the cubes and the textures resulting from the orthogonal projections onto a hexahedron of the original shading model for each cube position, and choose the best cube position. Our results show that properly rotated cubes enhance the perception of the shading and its aesthetics.</p>
         </div>
-        <div class="mt-5">
-          <img src="results/anim.png" alt="Transformation Sequence" class="w-full h-auto" loading="lazy">
+      </section>
+      <section class="paper-section" id="results">
+        <h2>Results</h2>
+        <div class="paper-body">
+          <figure class="mount">
+            <a aria-label="Enlarge image: Results" class="enlarge" href="results/results.png"><img alt="Results" decoding="async" height="270" loading="lazy" src="../../assets/media/CubeArt-results.webp" width="1280"/></a>
+          </figure>
+          <figure class="mount">
+            <a aria-label="Enlarge image: Dice Art (Dragon)" class="enlarge" href="results/dice_dragon.png"><img alt="Dice Art (Dragon)" decoding="async" height="396" loading="lazy" src="../../assets/media/CubeArt-dice_dragon.webp" width="1280"/></a>
+          </figure>
+          <figure class="mount">
+            <a aria-label="Enlarge image: Transformation Sequence" class="enlarge" href="results/anim.png"><img alt="Transformation Sequence" decoding="async" height="154" loading="lazy" src="../../assets/media/CubeArt-anim.webp" width="1280"/></a>
+          </figure>
         </div>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Links</h2>
-      <span class="text-lg mt-3 block">
-        <ul>
-          <li><a href="CubeArt_siga16.pdf" class="text-blue-600">Poster (Authors' version, 750 KB)</a></li>
-          <li><a href="CubeArt_siga16_supplemental.pdf" class="text-blue-600">Supplemental Material (16.4 MB)</a></li>
-          <li><a href="https://dx.doi.org/10.1145/3005274.3005305" class="text-blue-600">DOI</a></li>
-          <li><a href="http://www.saiensu.co.jp/?page=book_details&ISBN=4910054690460&YEAR=2016" class="text-blue-600">Cover (Japanese Science Magazine)</a></li>
-        </ul>
-      </span>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Acknowledgements</h2>
-      <span class="text-lg mt-3 block">
-        This work was supported by JSPS KAKENHI Grant number 16K12433.
-      </span>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Bibtex</h2>
-      <span class="text-lg mt-3 block">
-        <pre>
+      </section>
+      <section class="paper-section">
+        <h2>Links</h2>
+        <div class="paper-body">
+          <ul>
+            <li><a href="CubeArt_siga16.pdf">Poster (Authors' version, 750 KB)</a></li>
+            <li><a href="CubeArt_siga16_supplemental.pdf">Supplemental Material (16.4 MB)</a></li>
+            <li><a href="https://dx.doi.org/10.1145/3005274.3005305">DOI</a></li>
+            <li><a href="http://www.saiensu.co.jp/?page=book_details&amp;ISBN=4910054690460&amp;YEAR=2016">Cover (Japanese Science Magazine)</a></li>
+          </ul>
+        </div>
+      </section>
+      <section class="paper-section">
+        <h2>Acknowledgements</h2>
+        <div class="paper-body">
+          <p>This work was supported by JSPS KAKENHI Grant number 16K12433.</p>
+        </div>
+      </section>
+      <section class="paper-section">
+        <h2>Bibtex</h2>
+        <div class="paper-body">
+          <pre>
 @article{Kita:SA2016,
   title = {Cube Art},
   author = {Kita, Naoki and Miyata, Kazunori},
@@ -87,13 +106,18 @@
   doi = {10.1145/3005274.3005305},
 }
         </pre>
-      </span>
-    </section>
-  </div>
-
-</div>
-<footer class="mt-20 border-t py-5 text-center">
-<p class="text-gray-600">Copyright &copy; Naoki Kita All rights reserved.</p>
-</footer>
-</body>
+        </div>
+      </section>
+      <a class="return" href="../../index.html#project-CubeArt">All research projects</a>
+    </main>
+    <dialog aria-label="Enlarged research figure" class="figure-view">
+      <form method="dialog">
+        <button autofocus="" type="submit">Close image</button>
+      </form>
+      <img alt="" class="enlarged"/>
+    </dialog>
+    <footer class="frame">
+      <span>Copyright © Naoki Kita All rights reserved.</span>
+    </footer>
+  </body>
 </html>

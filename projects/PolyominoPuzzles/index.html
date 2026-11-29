@@ -1,74 +1,94 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="title" content="Polyomino Puzzles">
-<title>Polyomino Puzzles</title>
-<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-38577526-1"></script>
-<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'UA-38577526-1');</script>
-</head>
-<body class="antialiased font-sans">
-
-<div class="container mx-auto p-5">
-
-  <div class="text-center">
-      <h2 class="text-3xl font-bold">Computational Design of Polyomino Puzzles</h2>
-      <div class="flex justify-center text-lg mt-3 space-x-4"> 
-        <div><a href="http://naokita.xyz" class="text-blue-600">Naoki Kita</a><sup>†</sup></div>
-        <div><a href="http://www.jaist.ac.jp/~miyata/">Kazunori Miyata</a><sup>‡</sup></div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <title>Computational Design of Polyomino Puzzles · Naoki Kita</title>
+    <meta content="Naoki Kita, Shinshu University. Computational design, fabrication and geometric puzzle design." name="description"/>
+    <link href="../../assets/site.css" rel="stylesheet"/>
+    <script defer="" src="../../assets/figures.js"></script>
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-38577526-1"></script>
+    <script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'UA-38577526-1');</script>
+  </head>
+  <body class="edition ledger detail ledger-2026 option-standard" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="frame">
+        <a class="identity" href="../../index.html"><i aria-hidden="true" class="sign"></i>Research portfolio</a>
+        <nav aria-label="Site navigation">
+          <a href="../../index.html#projects">Projects</a>
+          <a href="../../index.html#publications">Publications</a>
+          <a href="../../index.html#activities">Activities</a>
+        </nav>
       </div>
-      <ul class="text-center affiliation text-lg">
-        <li><sup>†</sup> Tokyo University of Agriculture and Technology</li>
-        <li><sup>‡</sup> Japan Advanced Institute of Science and Technology</li>
-      </ul>
-      <p class="mt-3">CGI 2020</p>
-      <img src="teaser.png" alt="teaser image" class="mt-5 mx-auto w-full h-auto" loading="lazy">
-  </div>
-
-  <div>
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Abstract</h2>
-      <span class="text-lg mt-3 block">
-        People of all ages enjoy solving geometric puzzles. However, finding suitable puzzles, e.g., puzzles with a moderate level of difficulty or puzzles with intellectually stimulating shapes can be difficult. In addition, designing innovative and appealing puzzles requires demanding effort and, typically, involves many trial and error processes. In this paper, we introduce a computational approach for designing geometric puzzles. Existing approaches employ bottom-up, constructive algorithms to generate puzzle pieces; therefore, intervening in the piece generation procedure is difficult. Differing from existing approaches that generate puzzles automatically or semi-automatically, we propose a top-down, partitioning-based approach, that enables us to control and edit piece shapes. With a subtle modification, the proposed algorithm can be easily extended to both 3D polycube and 2D polyomino puzzle design. To generate a variety of piece shapes, the proposed approach involves a capacity-constrained graph partitioning algorithm combined with polyomino tiling. We demonstrate the versatility of the proposed approach through various example designs, including fabricated puzzles, created using the proposed method.
-      </span>
-    </section>
-
-    <section class="mt-10">
-        <h2 class="text-2xl font-bold">Results</h2>
-        <div class="mt-5">
-          <img src="results/result_sword.png" alt="Sword results" class="w-full h-auto" loading="lazy">
+    </header>
+    <main class="frame paper" id="main">
+      <nav aria-label="Breadcrumb" class="crumb">
+        <a href="../../index.html#projects">Research Projects</a>
+      </nav>
+      <header class="paper-title">
+        <p class="paper-venue">The Visual Computer (CGI 2020)</p>
+        <h1>Computational Design of Polyomino Puzzles</h1>
+        <div class="paper-info">
+          <div>
+            <div>
+              <a href="../../index.html">Naoki Kita</a>
+              <sup>†</sup>
+            </div>
+            <div>
+              <a href="http://www.jaist.ac.jp/~miyata/">Kazunori Miyata</a>
+              <sup>‡</sup>
+            </div>
+          </div>
+          <ul>
+            <li><sup>†</sup> Tokyo University of Agriculture and Technology</li>
+            <li><sup>‡</sup> Japan Advanced Institute of Science and Technology</li>
+          </ul>
+          <p>CGI 2020</p>
         </div>
-        <div class="mt-5">
-          <img src="results/result_heart.png" alt="Heart results" class="w-full h-auto" loading="lazy">
+      </header>
+      <figure class="mount">
+        <a aria-label="Enlarge image: Assembled and disassembled polycube puzzles" class="enlarge" href="teaser.png"><img alt="Assembled and disassembled polycube puzzles" decoding="async" height="503" loading="eager" src="../../assets/media/PolyominoPuzzles-teaser.webp" width="1280"/></a>
+      </figure>
+      <section class="paper-section">
+        <h2>Abstract</h2>
+        <div class="paper-body">
+          <p>People of all ages enjoy solving geometric puzzles. However, finding suitable puzzles, e.g., puzzles with a moderate level of difficulty or puzzles with intellectually stimulating shapes can be difficult. In addition, designing innovative and appealing puzzles requires demanding effort and, typically, involves many trial and error processes. In this paper, we introduce a computational approach for designing geometric puzzles. Existing approaches employ bottom-up, constructive algorithms to generate puzzle pieces; therefore, intervening in the piece generation procedure is difficult. Differing from existing approaches that generate puzzles automatically or semi-automatically, we propose a top-down, partitioning-based approach, that enables us to control and edit piece shapes. With a subtle modification, the proposed algorithm can be easily extended to both 3D polycube and 2D polyomino puzzle design. To generate a variety of piece shapes, the proposed approach involves a capacity-constrained graph partitioning algorithm combined with polyomino tiling. We demonstrate the versatility of the proposed approach through various example designs, including fabricated puzzles, created using the proposed method.</p>
         </div>
-        <div class="mt-5">
-          <img src="results/result3d.png" alt="3D results" class="w-full h-auto" loading="lazy">
+      </section>
+      <section class="paper-section" id="results">
+        <h2>Results</h2>
+        <div class="paper-body">
+          <figure class="mount">
+            <a aria-label="Enlarge image: Sword results" class="enlarge" href="results/result_sword.png"><img alt="Sword results" decoding="async" height="389" loading="lazy" src="../../assets/media/PolyominoPuzzles-result_sword.webp" width="1280"/></a>
+          </figure>
+          <figure class="mount">
+            <a aria-label="Enlarge image: Heart results" class="enlarge" href="results/result_heart.png"><img alt="Heart results" decoding="async" height="609" loading="lazy" src="../../assets/media/PolyominoPuzzles-result_heart.webp" width="1280"/></a>
+          </figure>
+          <figure class="mount">
+            <a aria-label="Enlarge image: 3D results" class="enlarge" href="results/result3d.png"><img alt="3D results" decoding="async" height="449" loading="lazy" src="../../assets/media/PolyominoPuzzles-result3d.webp" width="1280"/></a>
+          </figure>
         </div>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Links</h2>
-      <span class="text-lg mt-3 block">
-        <ul>
-          <li><a href="https://dx.doi.org/10.1007/s00371-020-01968-5" class="text-blue-600">DOI</a></li>
-        </ul>
-      </span>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Acknowledgements</h2>
-      <span class="text-lg mt-3 block">
-        This work was supported by JSPS KAKENHI Grant numbers 19K24338 and 20K19944.
-      </span>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Bibtex</h2>
-      <span class="text-lg mt-3 block">
-        <pre>
+      </section>
+      <section class="paper-section">
+        <h2>Links</h2>
+        <div class="paper-body">
+          <ul>
+            <li><a href="https://dx.doi.org/10.1007/s00371-020-01968-5">DOI</a></li>
+            <li><a href="https://link.springer.com/content/pdf/10.1007/s00371-020-01968-5.pdf">Publisher PDF</a></li>
+          </ul>
+        </div>
+      </section>
+      <section class="paper-section">
+        <h2>Acknowledgements</h2>
+        <div class="paper-body">
+          <p>This work was supported by JSPS KAKENHI Grant numbers 19K24338 and 20K19944.</p>
+        </div>
+      </section>
+      <section class="paper-section">
+        <h2>Bibtex</h2>
+        <div class="paper-body">
+          <pre>
 @article{Kita:CGI2020,
   title = {Computational design of polyomino puzzles},
   author = {Kita, Naoki and Miyata, Kazunori},
@@ -82,13 +102,18 @@
   doi = {10.1007/s00371-020-01968-5},
 }
         </pre>
-      </span>
-    </section>
-  </div>
-
-</div>
-<footer class="mt-20 border-t py-5 text-center">
-<p class="text-gray-600">Copyright &copy; Naoki Kita All rights reserved.</p>
-</footer>
-</body>
+        </div>
+      </section>
+      <a class="return" href="../../index.html#project-PolyominoPuzzles">All research projects</a>
+    </main>
+    <dialog aria-label="Enlarged research figure" class="figure-view">
+      <form method="dialog">
+        <button autofocus="" type="submit">Close image</button>
+      </form>
+      <img alt="" class="enlarged"/>
+    </dialog>
+    <footer class="frame">
+      <span>Copyright © Naoki Kita All rights reserved.</span>
+    </footer>
+  </body>
 </html>

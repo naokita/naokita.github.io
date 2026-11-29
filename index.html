@@ -1,480 +1,481 @@
-<!DOCTYPE html>
-<html lang="ja">
-
-<head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="title" content="Naoki KITA">
-    <meta name="description" content="This is Naoki KITA's website. Welcome!">
-    <title>Naoki KITA</title>
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.16/dist/tailwind.min.css" rel="stylesheet">
-    <script async src="https://www.googletagmanager.com/gtag/js?id=UA-38577526-1"></script>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <title>Naoki Kita</title>
+    <meta content="Naoki Kita, Shinshu University. Computational design, fabrication and geometric puzzle design." name="description"/>
+    <link href="assets/site.css" rel="stylesheet"/>
+    <script defer="" src="assets/figures.js"></script>
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-38577526-1"></script>
     <script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'UA-38577526-1');</script>
-    <style>
-        .publication-content {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.5s ease-out;
-        }
-
-        .publication-content.show {
-            max-height: 1000px; /* approximate max height */
-        }
-
-        .toggle:after {
-            content: '▶';
-        }
-
-        .toggle.show:after {
-            content: '▼';
-        }
-    </style>
-</head>
-
-<body class="font-sans text-gray-900">
-    <div class="container mx-auto px-4">
-
-        <!-- Bio -->
-        <div class="mt-10 md:flex justify-center items-center">
-            <img src="img/prof.jpg" alt="Profile image" class="w-full md:w-1/4 object-cover rounded-lg mx-auto md:mx-0 md:mr-6" loading="lazy">
-            <div class="text-center md:text-left md:ml-6">
-                <h2 class="text-lg md:text-2xl font-bold mt-4 md:mt-0">Naoki KITA</h2>
-                <p class="text-gray-600 text-sm md:text-base">Ph.D. Associate Professor</p>
-                <p class="text-gray-600 text-sm md:text-base">Email: nkita [at] cs.shinshu-u.ac.jp</p>
-                <p class="text-gray-600 text-sm md:text-base">Shinshu University</p>
-                <p class="mt-2 text-sm md:text-base">
-                    <a href="cv_kita.pdf" class="text-blue-500">CV</a> |
-                    <a href="https://scholar.google.at/citations?hl=en&user=_sCKWwoAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" class="text-blue-500">Google Scholar</a> | 
-                    <a href="https://researchmap.jp/nkita/" target="_blank" class="text-blue-500">researchmap</a>
-                </p>
+  </head>
+  <body class="edition ledger ledger-2026 option-standard" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="frame">
+        <a class="identity" href="#top"><i aria-hidden="true" class="sign"></i>Research portfolio</a>
+        <nav aria-label="Site navigation">
+          <a href="#projects">Projects</a>
+          <a href="#publications">Publications</a>
+          <a href="#activities">Activities</a>
+        </nav>
+      </div>
+    </header>
+    <main class="frame home" id="main">
+      <section class="profile" id="profile">
+        <div class="profile-inner">
+          <div class="portrait">
+            <img alt="Naoki Kita" decoding="async" height="352" loading="eager" src="assets/media/portrait.webp" width="512"/>
+          </div>
+          <div class="profile-copy">
+            <span class="affiliation">Shinshu University</span>
+            <h1>Naoki Kita</h1>
+            <p class="role">Ph.D. Associate Professor</p>
+            <p class="interests">Computational design &amp; fabrication<br/>Geometric puzzle design</p>
+            <div class="profile-links">
+              <a href="cv_kita.pdf">CV (PDF)</a>
+              <a href="https://scholar.google.at/citations?hl=en&amp;user=_sCKWwoAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a>
+              <a href="https://researchmap.jp/nkita/">researchmap</a>
             </div>
+          </div>
         </div>
-
-        <p class="mt-6 max-w-3xl mx-auto text-center text-gray-600">
-            I am an associate professor at Shinshu University. I received my Ph.D. at Japan Advanced Institute of Science and Technology (JAIST). I received my B.S. degree in science from Kanazawa University in 2009, and my M.S. in knowledge science from JAIST in 2011. My current research interests include computational design/fabrication and human visual perception, especially in layout/arrangement for discrete elements.
-        </p>
-
-        <!-- Projects -->
-        <section class="mt-10">
-            <h2 class="font-bold text-xl md:text-2xl">Projects</h2>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/StencilQR/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">StencilQR: Connectivity-enhanced Fabricable QR Codes for Stencil</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong></p>
-                    <p class="text-sm md:text-base italic">The Visual Computer (CGI 2025) <span class="text-red-500 text-sm md:text-base bg-red-100 px-2 py-1 rounded">Best Paper Award</span></p>
-                    <p class="mt-2 text-sm md:text-base">
-                    </p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="https://doi.org/10.1007/s00371-025-03937-2" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/ProtectiveForm/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Computational Design and Fabrication of Protective Foam</h4>
-                    <p class="text-sm md:text-base">Tsukasa Fukusato, <strong>Naoki Kita</strong></p>
-                    <p class="text-sm md:text-base italic">IEEE Computer Graphics and Applications (2025)</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="https://arxiv.org/abs/2503.09019" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">arXiv</a>
-                        <a href="https://doi.org/10.1109/MCG.2025.3556656" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/PackMold/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">PackMolds: Computational Design of Packaging Molds for Thermoforming</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong></p>
-                    <p class="text-sm md:text-base italic">The Visual Computer (CGI 2024)</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="https://doi.org/10.1007/s00371-024-03462-8" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/DissectionPuzzles/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Dissection Puzzles Composed of Multicolor Polyominoes</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong></p>
-                    <p class="text-sm md:text-base italic">Computer Graphics Forum (Pacific Graphics 2023)</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="https://doi.org/10.1111/cgf.14968" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/PaletteBasedImageSearch/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Palette-based Image Search with Color Weights</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Shiori Kawasaki, Takafumi Saito</p>
-                    <p class="text-sm md:text-base italic">SIGGRAPH Asia 2022 Posters</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="https://doi.org/10.1145/3550082.3564203" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/ProcCrystal/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Procedural Modeling of Crystal Clusters</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Satoshi Tsukii, Miwako Tsuru</p>
-                    <p class="text-sm md:text-base italic">SIGGRAPH Asia 2022 Posters</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="https://doi.org/10.1145/3550082.3564165" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/PolyominoPuzzles/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Computational Design of Polyomino Puzzles</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">The Visual Computer (CGI 2020)</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="projects/PolyominoPuzzles/index.html" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">Project page</a>
-                        <a href="https://dx.doi.org/10.1007/s00371-020-01968-5" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/CentrifugalPuzzles/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Computational Design of Generalized Centrifugal Puzzles</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Takafumi Saito</p>
-                    <p class="text-sm md:text-base italic">Computers & Graphics (SMI 2020)</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="projects/CentrifugalPuzzles/index.html" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">Project page</a>
-                        <a href="https://doi.org/10.1016/j.cag.2020.05.005" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/SphericalMapping/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Mapping Two-Dimensional Plots to a Spherical Surface using Elliptical Grid Mapping</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Grégoire Cliquet, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">Graphical Models (CVM 2020)</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="projects/SphericalMapping/index.html" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">Project page</a>
-                        <a href="https://doi.org/10.1016/j.gmod.2020.101067" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                        <a href="projects/SphericalMapping/SphericalMapping_cvm2020.pdf" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">PDF (Author's version, 12.7 MB)</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/MagicSheet/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Magic Sheet: Visual Cryptography with Common Shares</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">Computational Visual Media (CVM 2018)</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="projects/MagicSheet/index.html" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">Project page</a>
-                        <a href="https://dx.doi.org/10.1007/s41095-018-0108-x" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/CubeArt/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Cube Art</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">SIGGRAPH Asia 2016 Posters</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="projects/CubeArt/index.html" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">Project page</a>
-                        <a href="https://dx.doi.org/10.1145/3005274.3005305" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                        <a href="projects/CubeArt/CubeArt_siga16.pdf" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">PDF (Author's version, 16.4 MB)</a>
-                        <a href="http://www.saiensu.co.jp/?page=book_details&ISBN=4910054690460&YEAR=2016" target="_blank" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">Cover (Japanese Science Magazine)</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/ColorPalette/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Aesthetic Rating and Color Suggestion for Color Palettes</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">Computer Graphics Forum (Pacific Graphics 2016)</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="projects/ColorPalette/index.html" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">Project page</a>
-                        <a href="https://dx.doi.org/10.1111/cgf.13010" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                        <a href="projects/ColorPalette/ColorPalette_pg2016.pdf" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">PDF (Author's version, 11.6 MB)</a>
-                        <a href="projects/ColorPalette/ColorPalette_pg2016_supplemental_material.pdf" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">Supplemental Material (487 KB)</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/ElementPattern/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Multi-class Anisotropic Blue Noise Sampling for Discrete Element Pattern Generation</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">The Visual Computer (CGI'16)</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="projects/ElementPattern/index.html" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">Project page</a>
-                        <a href="https://dx.doi.org/10.1007/s00371-016-1248-6" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                        <a href="projects/ElementPattern/supplemental.pdf" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">Supplemental Material (16.1 MB)</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/PebbleMosaic/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Interactive procedural modeling of pebble mosaics</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">SIGGRAPH Asia 2011 Sketches</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="https://dx.doi.org/10.1145/2077378.2077422" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                        <a href="projects/PebbleMosaic/pebble_mosaic_siga2011.pdf" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">PDF (Author's version, 5.6 MB)</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/LibraryScene/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">A rule-based method for generating bookshelf models</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">SIGGRAPH Asia 2010 Posters</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="https://dx.doi.org/10.1145/1900354.1900394" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                        <a href="projects/LibraryScene/library_scene_siga2010.pdf" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">PDF (Author's version, 2.4 MB)</a>
-                    </p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between">
-                <img src="projects/SpiderHero/representative.webp" alt="" class="w-full md:w-1/4 object-cover rounded-lg" loading="lazy">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Spider Hero: A VR application using pulling force feedback system</h4>
-                    <p class="text-sm md:text-base">Ken Ishibashi, Toni Da Luz, Remmy Eynard, <strong>Naoki Kita</strong>, Nan Jian, Hiroshi Segi, Keisuke Terada, Kyohei Fujita, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">VRCAI 2009</p>
-                    <p class="mt-2 text-sm md:text-base">
-                        <a href="https://dx.doi.org/10.1145/1670252.1670294" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                    </p>
-                </div>
-            </div>
+        <details class="biography">
+          <summary>Biography &amp; contact</summary>
+          <div>
+            <p>I am an associate professor at Shinshu University. I received my Ph.D. at Japan Advanced Institute of Science and Technology (JAIST). I received my B.S. degree in science from Kanazawa University in 2009, and my M.S. in knowledge science from JAIST in 2011. My current research interests include computational design/fabrication and human visual perception, especially in layout/arrangement for discrete elements.</p>
+            <p>Email: nkita [at] cs.shinshu-u.ac.jp</p>
+          </div>
+        </details>
+      </section>
+      <div class="catalog">
+        <section class="gallery" id="projects">
+          <div class="gallery-head">
+            <h2>Research Projects</h2>
+            <span class="total">18 projects</span>
+          </div>
+          <aside class="ledger-index">
+            <h3>Years</h3>
+            <nav aria-label="Jump to publication year" class="year-nav">
+              <a class="tint-0" href="#y-2026">2026</a>
+              <a class="tint-1" href="#y-2025">2025</a>
+              <a class="tint-2" href="#y-2024">2024</a>
+              <a class="tint-3" href="#y-2023">2023</a>
+              <a class="tint-4" href="#y-2022">2022</a>
+              <a class="tint-0" href="#y-2020">2020</a>
+              <a class="tint-1" href="#y-2018">2018</a>
+              <a class="tint-2" href="#y-2016">2016</a>
+              <a class="tint-3" href="#y-2011">2011</a>
+              <a class="tint-4" href="#y-2010">2010</a>
+              <a class="tint-0" href="#y-2009">2009</a>
+            </nav>
+          </aside>
+          <div class="ledger-list">
+            <section class="year-group tint-0" id="y-2026">
+              <h3 class="year-num">2026</h3>
+              <div class="cards">
+                <article class="project nicograph" data-project="FastDissectionClustering" id="project-FastDissectionClustering">
+                  <a aria-label="Enlarge the geometric dissection puzzle figure" class="thumbnail enlarge" href="assets/media/dissection-2026.jpg"><img alt="Twelve colored dissection-puzzle arrangements, including C and cat, H and house, and geometric silhouettes." decoding="async" fetchpriority="high" height="600" src="assets/media/dissection-2026.webp" width="900"/></a>
+                  <div class="card-copy">
+                    <p class="citation"><span>NICOGRAPH 2026 Posters (in Japanese)</span></p>
+                    <h4>Fast Hierarchical Clustering for Geometric Dissection Puzzles</h4>
+                    <p class="ja-title" lang="ja">裁ち合わせパズル生成のための階層的クラスタリングの高速化</p>
+                    <p class="authors"><strong>Naoki Kita</strong></p>
+                    <span class="award">Best Poster Award</span>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="Program · P-35 — Fast Hierarchical Clustering for Geometric Dissection Puzzles" class="res res-extra" href="https://www.art-science.org/nicograph/nico2026/#session"><i aria-hidden="true"></i>Program · P-35</a>
+                  </div>
+                </article>
+                <article class="project scf" data-project="ReusableProtectiveFoam" id="project-ReusableProtectiveFoam">
+                  <div aria-label="Research thumbnail pending" class="thumbnail pending" role="img">
+                    <i aria-hidden="true"></i>
+                    <span aria-hidden="true">Thumbnail pending</span>
+                  </div>
+                  <div class="card-copy">
+                    <p class="citation"><span>SCF 2026 Posters</span></p>
+                    <h4>Computational Design of Reusable Protective Foam for Multiple Objects</h4>
+                    <p class="journal">Adjunct Proceedings of the 11th ACM Symposium on Computational Fabrication</p>
+                    <p class="authors">Daisuke Kitaura, Tsukasa Fukusato, <strong>Naoki Kita</strong></p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Computational Design of Reusable Protective Foam for Multiple Objects" class="res res-doi" href="https://dl.acm.org/doi/10.1145/3828643.3858247"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Program — Computational Design of Reusable Protective Foam for Multiple Objects" class="res res-extra" href="https://scf.acm.org/2026/posters.html"><i aria-hidden="true"></i>Program</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section class="year-group tint-1" id="y-2025">
+              <h3 class="year-num">2025</h3>
+              <div class="cards">
+                <article class="project" data-project="StencilQR" id="project-StencilQR">
+                  <div class="thumbnail">
+                    <img alt="Fabricated QR-code stencils and the patterns they produce" decoding="async" height="520" loading="eager" src="assets/media/StencilQR.webp" width="780"/>
+                  </div>
+                  <div class="card-copy">
+                    <p class="citation"><span>CGI</span></p>
+                    <h4>StencilQR: Connectivity-enhanced Fabricable QR Codes for Stencil</h4>
+                    <p class="journal">The Visual Computer</p>
+                    <p class="authors"><strong>Naoki Kita</strong></p>
+                    <span class="award">Best Paper Award</span>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — StencilQR: Connectivity-enhanced Fabricable QR Codes for Stencil" class="res res-doi" href="https://doi.org/10.1007/s00371-025-03937-2"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Publisher PDF — StencilQR: Connectivity-enhanced Fabricable QR Codes for Stencil" class="res res-pdf" href="https://link.springer.com/content/pdf/10.1007/s00371-025-03937-2.pdf"><i aria-hidden="true"></i>Publisher PDF</a>
+                  </div>
+                </article>
+                <article class="project" data-project="ProtectiveForm" id="project-ProtectiveForm">
+                  <div class="thumbnail">
+                    <img alt="Examples of protective foam fitted around objects" decoding="async" height="450" loading="eager" src="assets/media/ProtectiveForm.webp" width="780"/>
+                  </div>
+                  <div class="card-copy">
+                    <p class="citation"><span>IEEE Computer Graphics and Applications</span></p>
+                    <h4>Computational Design and Fabrication of Protective Foam</h4>
+                    <p class="authors">Tsukasa Fukusato, <strong>Naoki Kita</strong></p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Computational Design and Fabrication of Protective Foam" class="res res-doi" href="https://doi.org/10.1109/MCG.2025.3556656"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Preprint PDF — Computational Design and Fabrication of Protective Foam" class="res res-pdf" href="https://arxiv.org/pdf/2503.09019"><i aria-hidden="true"></i>Preprint PDF</a>
+                    <a aria-label="arXiv — Computational Design and Fabrication of Protective Foam" class="res res-extra" href="https://arxiv.org/abs/2503.09019"><i aria-hidden="true"></i>arXiv</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section class="year-group tint-2" id="y-2024">
+              <h3 class="year-num">2024</h3>
+              <div class="cards">
+                <article class="project" data-project="PackMold" id="project-PackMold">
+                  <div class="thumbnail">
+                    <img alt="Thermoformed packaging around animal models" decoding="async" height="520" loading="lazy" src="assets/media/PackMold.webp" width="780"/>
+                  </div>
+                  <div class="card-copy">
+                    <p class="citation"><span>CGI</span></p>
+                    <h4>PackMolds: Computational Design of Packaging Molds for Thermoforming</h4>
+                    <p class="journal">The Visual Computer</p>
+                    <p class="authors"><strong>Naoki Kita</strong></p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — PackMolds: Computational Design of Packaging Molds for Thermoforming" class="res res-doi" href="https://doi.org/10.1007/s00371-024-03462-8"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Publisher PDF — PackMolds: Computational Design of Packaging Molds for Thermoforming" class="res res-pdf" href="https://link.springer.com/content/pdf/10.1007/s00371-024-03462-8.pdf"><i aria-hidden="true"></i>Publisher PDF</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section class="year-group tint-3" id="y-2023">
+              <h3 class="year-num">2023</h3>
+              <div class="cards">
+                <article class="project" data-project="DissectionPuzzles" id="project-DissectionPuzzles">
+                  <div class="thumbnail">
+                    <img alt="Multicolor pieces assembled into two different silhouettes" decoding="async" height="396" loading="lazy" src="assets/media/DissectionPuzzles.webp" width="780"/>
+                  </div>
+                  <div class="card-copy">
+                    <p class="citation"><span>Pacific Graphics</span></p>
+                    <h4>Dissection Puzzles Composed of Multicolor Polyominoes</h4>
+                    <p class="journal">Computer Graphics Forum</p>
+                    <p class="authors"><strong>Naoki Kita</strong></p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Dissection Puzzles Composed of Multicolor Polyominoes" class="res res-doi" href="https://doi.org/10.1111/cgf.14968"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Publisher PDF — Dissection Puzzles Composed of Multicolor Polyominoes" class="res res-pdf" href="https://onlinelibrary.wiley.com/doi/pdf/10.1111/cgf.14968"><i aria-hidden="true"></i>Publisher PDF</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section class="year-group tint-4" id="y-2022">
+              <h3 class="year-num">2022</h3>
+              <div class="cards">
+                <article class="project" data-project="PaletteBasedImageSearch" id="project-PaletteBasedImageSearch">
+                  <div class="thumbnail">
+                    <img alt="Image search interface with a weighted color palette" decoding="async" height="430" loading="lazy" src="assets/media/PaletteBasedImageSearch.webp" width="780"/>
+                  </div>
+                  <div class="card-copy">
+                    <p class="citation"><span>SIGGRAPH Asia Posters</span></p>
+                    <h4>Palette-based Image Search with Color Weights</h4>
+                    <p class="authors"><strong>Naoki Kita</strong>, Shiori Kawasaki, Takafumi Saito</p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Palette-based Image Search with Color Weights" class="res res-doi" href="https://doi.org/10.1145/3550082.3564203"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Publisher PDF — Palette-based Image Search with Color Weights" class="res res-pdf" href="https://dl.acm.org/doi/pdf/10.1145/3550082.3564203"><i aria-hidden="true"></i>Publisher PDF</a>
+                  </div>
+                </article>
+                <article class="project" data-project="ProcCrystal" id="project-ProcCrystal">
+                  <div class="thumbnail">
+                    <img alt="A crystal cluster shown as a wireframe, outlines and colored geometry" decoding="async" height="480" loading="lazy" src="assets/media/ProcCrystal.webp" width="780"/>
+                  </div>
+                  <div class="card-copy">
+                    <p class="citation"><span>SIGGRAPH Asia Posters</span></p>
+                    <h4>Procedural Modeling of Crystal Clusters</h4>
+                    <p class="authors"><strong>Naoki Kita</strong>, Satoshi Tsukii, Miwako Tsuru</p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Procedural Modeling of Crystal Clusters" class="res res-doi" href="https://doi.org/10.1145/3550082.3564165"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Publisher PDF — Procedural Modeling of Crystal Clusters" class="res res-pdf" href="https://dl.acm.org/doi/pdf/10.1145/3550082.3564165"><i aria-hidden="true"></i>Publisher PDF</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section class="year-group tint-0" id="y-2020">
+              <h3 class="year-num">2020</h3>
+              <div class="cards">
+                <article class="project" data-project="PolyominoPuzzles" id="project-PolyominoPuzzles">
+                  <a aria-label="Computational Design of Polyomino Puzzles" class="thumbnail" href="projects/PolyominoPuzzles/index.html"><img alt="Assembled and disassembled polycube puzzles" decoding="async" height="521" loading="lazy" src="assets/media/PolyominoPuzzles.webp" width="780"/></a>
+                  <div class="card-copy">
+                    <p class="citation"><span>CGI</span></p>
+                    <h4><a href="projects/PolyominoPuzzles/index.html">Computational Design of Polyomino Puzzles</a></h4>
+                    <p class="journal">The Visual Computer</p>
+                    <p class="authors"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Computational Design of Polyomino Puzzles" class="res res-doi" href="https://dx.doi.org/10.1007/s00371-020-01968-5"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Project Page — Computational Design of Polyomino Puzzles" class="res res-page" href="projects/PolyominoPuzzles/index.html"><i aria-hidden="true"></i>Project Page</a>
+                    <a aria-label="Publisher PDF — Computational Design of Polyomino Puzzles" class="res res-pdf" href="https://link.springer.com/content/pdf/10.1007/s00371-020-01968-5.pdf"><i aria-hidden="true"></i>Publisher PDF</a>
+                  </div>
+                </article>
+                <article class="project" data-project="CentrifugalPuzzles" id="project-CentrifugalPuzzles">
+                  <a aria-label="Computational Design of Generalized Centrifugal Puzzles" class="thumbnail" href="projects/CentrifugalPuzzles/index.html"><img alt="A tree-shaped centrifugal puzzle and its hexagonal base" decoding="async" height="546" loading="lazy" src="assets/media/CentrifugalPuzzles.webp" width="780"/></a>
+                  <div class="card-copy">
+                    <p class="citation"><span>SMI</span></p>
+                    <h4><a href="projects/CentrifugalPuzzles/index.html">Computational Design of Generalized Centrifugal Puzzles</a></h4>
+                    <p class="journal">Computers &amp; Graphics</p>
+                    <p class="authors"><strong>Naoki Kita</strong>, Takafumi Saito</p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Computational Design of Generalized Centrifugal Puzzles" class="res res-doi" href="https://doi.org/10.1016/j.cag.2020.05.005"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Project Page — Computational Design of Generalized Centrifugal Puzzles" class="res res-page" href="projects/CentrifugalPuzzles/index.html"><i aria-hidden="true"></i>Project Page</a>
+                    <a aria-label="Grant report PDF (JA) — Computational Design of Generalized Centrifugal Puzzles" class="res res-pdf" href="https://kaken.nii.ac.jp/file/KAKENHI-PROJECT-19K24338/19K24338seika.pdf"><i aria-hidden="true"></i>Grant report PDF (JA)</a>
+                    <a aria-label="Video — Computational Design of Generalized Centrifugal Puzzles" class="res res-video" href="projects/CentrifugalPuzzles/supplemental_video.mp4"><i aria-hidden="true"></i>Video</a>
+                  </div>
+                </article>
+                <article class="project" data-project="SphericalMapping" id="project-SphericalMapping">
+                  <a aria-label="Mapping Two-Dimensional Plots to a Spherical Surface using Elliptical Grid Mapping" class="thumbnail" href="projects/SphericalMapping/index.html"><img alt="Two-dimensional plots mapped onto spheres" decoding="async" height="475" loading="lazy" src="assets/media/SphericalMapping.webp" width="780"/></a>
+                  <div class="card-copy">
+                    <p class="citation"><span>CVM</span></p>
+                    <h4><a href="projects/SphericalMapping/index.html">Mapping Two-Dimensional Plots to a Spherical Surface using Elliptical Grid Mapping</a></h4>
+                    <p class="journal">Graphical Models</p>
+                    <p class="authors"><strong>Naoki Kita</strong>, Grégoire Cliquet, Kazunori Miyata</p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Mapping Two-Dimensional Plots to a Spherical Surface using Elliptical Grid Mapping" class="res res-doi" href="https://doi.org/10.1016/j.gmod.2020.101067"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Project Page — Mapping Two-Dimensional Plots to a Spherical Surface using Elliptical Grid Mapping" class="res res-page" href="projects/SphericalMapping/index.html"><i aria-hidden="true"></i>Project Page</a>
+                    <a aria-label="Paper PDF — Mapping Two-Dimensional Plots to a Spherical Surface using Elliptical Grid Mapping" class="res res-pdf" href="projects/SphericalMapping/SphericalMapping_cvm2020.pdf"><i aria-hidden="true"></i>Paper PDF</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section class="year-group tint-1" id="y-2018">
+              <h3 class="year-num">2018</h3>
+              <div class="cards">
+                <article class="project" data-project="MagicSheet" id="project-MagicSheet">
+                  <a aria-label="Magic Sheet: Visual Cryptography with Common Shares" class="thumbnail" href="projects/MagicSheet/index.html"><img alt="Paintings reproduced using visual cryptography" decoding="async" height="458" loading="lazy" src="assets/media/MagicSheet.webp" width="780"/></a>
+                  <div class="card-copy">
+                    <p class="citation"><span>CVM</span></p>
+                    <h4><a href="projects/MagicSheet/index.html">Magic Sheet: Visual Cryptography with Common Shares</a></h4>
+                    <p class="journal">Computational Visual Media</p>
+                    <p class="authors"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Magic Sheet: Visual Cryptography with Common Shares" class="res res-doi" href="https://dx.doi.org/10.1007/s41095-018-0108-x"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Project Page — Magic Sheet: Visual Cryptography with Common Shares" class="res res-page" href="projects/MagicSheet/index.html"><i aria-hidden="true"></i>Project Page</a>
+                    <a aria-label="Paper PDF — Magic Sheet: Visual Cryptography with Common Shares" class="res res-pdf" href="https://link.springer.com/content/pdf/10.1007/s41095-018-0108-x.pdf"><i aria-hidden="true"></i>Paper PDF</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section class="year-group tint-2" id="y-2016">
+              <h3 class="year-num">2016</h3>
+              <div class="cards">
+                <article class="project" data-project="CubeArt" id="project-CubeArt">
+                  <a aria-label="Cube Art" class="thumbnail" href="projects/CubeArt/index.html"><img alt="Two rabbits constructed from cubes, one using dice" decoding="async" height="527" loading="lazy" src="assets/media/CubeArt.webp" width="780"/></a>
+                  <div class="card-copy">
+                    <p class="citation"><span>SIGGRAPH Asia Posters</span></p>
+                    <h4><a href="projects/CubeArt/index.html">Cube Art</a></h4>
+                    <p class="authors"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Cube Art" class="res res-doi" href="https://dx.doi.org/10.1145/3005274.3005305"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Project Page — Cube Art" class="res res-page" href="projects/CubeArt/index.html"><i aria-hidden="true"></i>Project Page</a>
+                    <a aria-label="Poster PDF — Cube Art" class="res res-pdf" href="projects/CubeArt/CubeArt_siga16.pdf"><i aria-hidden="true"></i>Poster PDF</a>
+                    <a aria-label="Supplement PDF — Cube Art" class="res res-supp" href="projects/CubeArt/CubeArt_siga16_supplemental.pdf"><i aria-hidden="true"></i>Supplement PDF</a>
+                    <a aria-label="Magazine cover — Cube Art" class="res res-extra" href="http://www.saiensu.co.jp/?page=book_details&amp;ISBN=4910054690460&amp;YEAR=2016"><i aria-hidden="true"></i>Magazine cover</a>
+                  </div>
+                </article>
+                <article class="project" data-project="ColorPalette" id="project-ColorPalette">
+                  <a aria-label="Aesthetic Rating and Color Suggestion for Color Palettes" class="thumbnail" href="projects/ColorPalette/index.html"><img alt="Color palettes and recolored floral patterns" decoding="async" height="552" loading="lazy" src="assets/media/ColorPalette.webp" width="780"/></a>
+                  <div class="card-copy">
+                    <p class="citation"><span>Pacific Graphics</span></p>
+                    <h4><a href="projects/ColorPalette/index.html">Aesthetic Rating and Color Suggestion for Color Palettes</a></h4>
+                    <p class="journal">Computer Graphics Forum</p>
+                    <p class="authors"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Aesthetic Rating and Color Suggestion for Color Palettes" class="res res-doi" href="https://dx.doi.org/10.1111/cgf.13010"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Project Page — Aesthetic Rating and Color Suggestion for Color Palettes" class="res res-page" href="projects/ColorPalette/index.html"><i aria-hidden="true"></i>Project Page</a>
+                    <a aria-label="Paper PDF — Aesthetic Rating and Color Suggestion for Color Palettes" class="res res-pdf" href="projects/ColorPalette/ColorPalette_pg2016.pdf"><i aria-hidden="true"></i>Paper PDF</a>
+                    <a aria-label="Supplement PDF — Aesthetic Rating and Color Suggestion for Color Palettes" class="res res-supp" href="projects/ColorPalette/ColorPalette_pg2016_supplemental_material.pdf"><i aria-hidden="true"></i>Supplement PDF</a>
+                  </div>
+                </article>
+                <article class="project" data-project="ElementPattern" id="project-ElementPattern">
+                  <a aria-label="Multi-class Anisotropic Blue Noise Sampling for Discrete Element Pattern Generation" class="thumbnail" href="projects/ElementPattern/index.html"><img alt="Scattered leaves and flowers arranged into a pattern" decoding="async" height="532" loading="lazy" src="assets/media/ElementPattern.webp" width="780"/></a>
+                  <div class="card-copy">
+                    <p class="citation"><span>CGI</span></p>
+                    <h4><a href="projects/ElementPattern/index.html">Multi-class Anisotropic Blue Noise Sampling for Discrete Element Pattern Generation</a></h4>
+                    <p class="journal">The Visual Computer</p>
+                    <p class="authors"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Multi-class Anisotropic Blue Noise Sampling for Discrete Element Pattern Generation" class="res res-doi" href="https://dx.doi.org/10.1007/s00371-016-1248-6"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Project Page — Multi-class Anisotropic Blue Noise Sampling for Discrete Element Pattern Generation" class="res res-page" href="projects/ElementPattern/index.html"><i aria-hidden="true"></i>Project Page</a>
+                    <a aria-label="Publisher PDF — Multi-class Anisotropic Blue Noise Sampling for Discrete Element Pattern Generation" class="res res-pdf" href="https://link.springer.com/content/pdf/10.1007/s00371-016-1248-6.pdf"><i aria-hidden="true"></i>Publisher PDF</a>
+                    <a aria-label="Supplement PDF — Multi-class Anisotropic Blue Noise Sampling for Discrete Element Pattern Generation" class="res res-supp" href="projects/ElementPattern/supplemental.pdf"><i aria-hidden="true"></i>Supplement PDF</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section class="year-group tint-3" id="y-2011">
+              <h3 class="year-num">2011</h3>
+              <div class="cards">
+                <article class="project" data-project="PebbleMosaic" id="project-PebbleMosaic">
+                  <div class="thumbnail">
+                    <img alt="A heart motif made from small pebbles" decoding="async" height="586" loading="lazy" src="assets/media/PebbleMosaic.webp" width="780"/>
+                  </div>
+                  <div class="card-copy">
+                    <p class="citation"><span>SIGGRAPH Asia Sketches</span></p>
+                    <h4>Interactive procedural modeling of pebble mosaics</h4>
+                    <p class="authors"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Interactive procedural modeling of pebble mosaics" class="res res-doi" href="https://dx.doi.org/10.1145/2077378.2077422"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Paper PDF — Interactive procedural modeling of pebble mosaics" class="res res-pdf" href="projects/PebbleMosaic/pebble_mosaic_siga2011.pdf"><i aria-hidden="true"></i>Paper PDF</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section class="year-group tint-4" id="y-2010">
+              <h3 class="year-num">2010</h3>
+              <div class="cards">
+                <article class="project" data-project="LibraryScene" id="project-LibraryScene">
+                  <div class="thumbnail">
+                    <img alt="A procedurally generated library interior" decoding="async" height="370" loading="lazy" src="assets/media/LibraryScene.webp" width="780"/>
+                  </div>
+                  <div class="card-copy">
+                    <p class="citation"><span>SIGGRAPH Asia Posters</span></p>
+                    <h4>A rule-based method for generating bookshelf models</h4>
+                    <p class="authors"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — A rule-based method for generating bookshelf models" class="res res-doi" href="https://dx.doi.org/10.1145/1900354.1900394"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Paper PDF — A rule-based method for generating bookshelf models" class="res res-pdf" href="projects/LibraryScene/library_scene_siga2010.pdf"><i aria-hidden="true"></i>Paper PDF</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+            <section class="year-group tint-0" id="y-2009">
+              <h3 class="year-num">2009</h3>
+              <div class="cards">
+                <article class="project" data-project="SpiderHero" id="project-SpiderHero">
+                  <div class="thumbnail">
+                    <img alt="A participant using the virtual reality installation" decoding="async" height="549" loading="lazy" src="assets/media/SpiderHero.webp" width="780"/>
+                  </div>
+                  <div class="card-copy">
+                    <p class="citation"><span>VRCAI</span></p>
+                    <h4>Spider Hero: A VR application using pulling force feedback system</h4>
+                    <p class="authors">Ken Ishibashi, Toni Da Luz, Remmy Eynard, <strong>Naoki Kita</strong>, Nan Jian, Hiroshi Segi, Keisuke Terada, Kyohei Fujita, Kazunori Miyata</p>
+                  </div>
+                  <div class="resources">
+                    <a aria-label="DOI — Spider Hero: A VR application using pulling force feedback system" class="res res-doi" href="https://dx.doi.org/10.1145/1670252.1670294"><i aria-hidden="true"></i>DOI</a>
+                    <a aria-label="Publisher PDF — Spider Hero: A VR application using pulling force feedback system" class="res res-pdf" href="https://dl.acm.org/doi/pdf/10.1145/1670252.1670294"><i aria-hidden="true"></i>Publisher PDF</a>
+                  </div>
+                </article>
+              </div>
+            </section>
+          </div>
         </section>
-
-        <!-- Publications -->
-        <section class="mt-10">
-            <h2 class="font-bold text-xl md:text-2xl toggle-publications cursor-pointer">Journals<span class="toggle"></span></h2>
-        
-            <!-- International Journals -->
-            <h3 class="font-bold text-lg md:text-xl mt-4 publication-content">International Journals</h3>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">StencilQR: Connectivity-enhanced Fabricable QR Codes for Stencil</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong></p>
-                    <p class="text-sm md:text-base italic">The Visual Computer, Vol.41, pp.6363--6374, (2025)</p>
-                    <a href="https://doi.org/10.1007/s00371-025-03937-2" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Computational Design and Fabrication of Protective Foam</h4>
-                    <p class="text-sm md:text-base">Tsukasa Fukusato, <strong>Naoki Kita</strong></p>
-                    <p class="text-sm md:text-base italic">IEEE Computer Graphics and Applications, 8 pages (2025)</p>
-                    <a href="https://doi.org/10.1109/MCG.2025.3556656" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">PackMolds: computational design of packaging molds for thermoforming</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong></p>
-                    <p class="text-sm md:text-base italic">The Visual Computer, Vol. 40, pp.4689--4700 (2024)</p>
-                    <a href="https://doi.org/10.1007/s00371-024-03462-8" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Dissection Puzzles Composed of Multicolor Polyominoes</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong></p>
-                    <p class="text-sm md:text-base italic">Computer Graphics Forum, Vol. 42, Issue 7, e14968 (2023)</p>
-                    <a href="https://doi.org/10.1111/cgf.14968" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Computational design of polyomino puzzles</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">The Visual Computer, Vol.37, No.4, pp.777--787 (2021)</p>
-                    <a href="https://dx.doi.org/10.1007/s00371-020-01968-5" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Computational design of generalized centrifugal puzzles</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Takafumi Saito</p>
-                    <p class="text-sm md:text-base italic">Computers & Graphics, Vol.90, pp.21--28 (2020)</p>
-                    <a href="https://doi.org/10.1016/j.cag.2020.05.005" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Mapping two-dimensional plots to a spherical surface using elliptical grid mapping</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Grégoire Cliquet, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">Graphical Models, Vol.109, 101067 (2020)</p>
-                    <a href="https://doi.org/10.1016/j.gmod.2020.101067" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Integration of machine learning and open access geospatial data for land cover mapping</h4>
-                    <p class="text-sm md:text-base">Mohammad Mardani, Hossein Mardani, Lorenzo De Simone, Samuel Varas, <strong>Naoki Kita</strong>, Takafumi Saito </p>
-                    <p class="text-sm md:text-base italic">Remote Sensing, Vol.11, No.16, 1907 (2019)</p>
-                    <a href="https://doi.org/10.3390/rs11161907" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                </div>
-            </div>
-            
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Magic sheets: visual cryptography with common shares</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">Computational Visual Media, Vol.4, No.2, pp.185--195 (2018)</p>
-                    <a href="https://dx.doi.org/10.1007/s41095-018-0108-x" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Aesthetic rating and color suggestion for color palettes</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">Computer Graphics Forum, Vol.35, No.7, pp.127--136 (2016)</p>
-                    <a href="https://dx.doi.org/10.1111/cgf.13010" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">Multi-class anisotropic blue noise sampling for discrete element pattern generation</h4>
-                    <p class="text-sm md:text-base"><strong>Naoki Kita</strong>, Kazunori Miyata</p>
-                    <p class="text-sm md:text-base italic">The Visual Computer, Springer, Vol.32, No.6, pp.1035--1044 (2016)</p>
-                    <a href="https://dx.doi.org/10.1007/s00371-016-1248-6" class="text-blue-500 text-sm md:text-base bg-gray-200 px-2 py-1 rounded">DOI</a>
-                </div>
-            </div>
-    
-            <!-- Domestic Journals -->
-            <h3 class="font-bold text-lg md:text-xl mt-4 publication-content">Domestic Journals</h3>
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">模様の連続性を担保した包装紙デザインの自動生成</h4>
-                    <p class="text-sm md:text-base">菅原万梨夏, 田村崚, <strong>北直樹</strong>, 斎藤隆文</p>
-                    <p class="text-sm md:text-base italic">画像電子学会誌, Vol.50, No.3, pp.419--424 (2021)</p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">グラフィックデザインのためのセマンティクスを考慮した色候補生成</h4>
-                    <p class="text-sm md:text-base">玉置尚吾, <strong>北直樹</strong>, 斎藤隆文</p>
-                    <p class="text-sm md:text-base italic">画像電子学会誌, Vol.50, No.2, pp.277--283 (2021)</p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">モアレを用いた多彩な動き生成</h4>
-                    <p class="text-sm md:text-base">安部龍馬, <strong>北直樹</strong>, 斎藤隆文</p>
-                    <p class="text-sm md:text-base italic">画像電子学会誌, Vol.50, No.2, pp.265--271 (2021)</p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">没入的VRデータ可視化のための2次元プロットの球面マッピング</h4>
-                    <p class="text-sm md:text-base"><strong>北直樹</strong>, Grégoire Cliquet, 宮田一乘</p>
-                    <p class="text-sm md:text-base italic">画像電子学会誌, Vol.47, No.4, pp.425--432 (2018)</p>
-                </div>
-            </div>
-
-            <div class="mt-5 flex flex-col md:flex-row md:items-center md:justify-between publication-content">
-                <div class="mt-4 md:mt-0 md:ml-6 md:w-3/4">
-                    <h4 class="font-bold text-lg md:text-xl">スパイダーヒーロー: 張力提示によるエンタテインメントVR</h4>
-                    <p class="text-sm md:text-base">石橋賢, Toni Da Luz, Remy Eynard, <strong>北直樹</strong>, 姜南, 瀬木宏, 寺田圭祐, 藤田恭平, 宮田一乘</p>
-                    <p class="text-sm md:text-base italic">映像情報メディア学会誌, Vol.66, No.1, pp.J11--J16 (2012)</p>
-                </div>
-            </div>
-            <p class="mt-4">Check out my complete list of publications on <a href="https://scholar.google.at/citations?hl=en&user=_sCKWwoAAAAJ&view_op=list_works&sortby=pubdate" target="_blank" class="text-blue-500">Google Scholar</a> or <a href="https://researchmap.jp/nkita/" target="_blank" class="text-blue-500">researchmap</a>.</p>
+        <section class="section wrap record" id="publications">
+          <div class="section-head">
+            <h2>Publications</h2>
+            <span class="micro">Journals</span>
+          </div>
+          <details>
+            <summary>International Journals<span class="micro">11</span></summary>
+            <ol class="publist" lang="en">
+              <li><h4>StencilQR: Connectivity-enhanced Fabricable QR Codes for Stencil</h4><p><strong>Naoki Kita</strong></p><p class="venue">The Visual Computer, Vol.41, pp.6363--6374, (2025) <a href="https://doi.org/10.1007/s00371-025-03937-2">DOI</a></p></li>
+              <li><h4>Computational Design and Fabrication of Protective Foam</h4><p>Tsukasa Fukusato, <strong>Naoki Kita</strong></p><p class="venue">IEEE Computer Graphics and Applications, 8 pages (2025) <a href="https://doi.org/10.1109/MCG.2025.3556656">DOI</a></p></li>
+              <li><h4>PackMolds: computational design of packaging molds for thermoforming</h4><p><strong>Naoki Kita</strong></p><p class="venue">The Visual Computer, Vol. 40, pp.4689--4700 (2024) <a href="https://doi.org/10.1007/s00371-024-03462-8">DOI</a></p></li>
+              <li><h4>Dissection Puzzles Composed of Multicolor Polyominoes</h4><p><strong>Naoki Kita</strong></p><p class="venue">Computer Graphics Forum, Vol. 42, Issue 7, e14968 (2023) <a href="https://doi.org/10.1111/cgf.14968">DOI</a></p></li>
+              <li><h4>Computational design of polyomino puzzles</h4><p><strong>Naoki Kita</strong>, Kazunori Miyata</p><p class="venue">The Visual Computer, Vol.37, No.4, pp.777--787 (2021) <a href="https://dx.doi.org/10.1007/s00371-020-01968-5">DOI</a></p></li>
+              <li><h4>Computational design of generalized centrifugal puzzles</h4><p><strong>Naoki Kita</strong>, Takafumi Saito</p><p class="venue">Computers &amp; Graphics, Vol.90, pp.21--28 (2020) <a href="https://doi.org/10.1016/j.cag.2020.05.005">DOI</a></p></li>
+              <li><h4>Mapping two-dimensional plots to a spherical surface using elliptical grid mapping</h4><p><strong>Naoki Kita</strong>, Grégoire Cliquet, Kazunori Miyata</p><p class="venue">Graphical Models, Vol.109, 101067 (2020) <a href="https://doi.org/10.1016/j.gmod.2020.101067">DOI</a></p></li>
+              <li><h4>Integration of machine learning and open access geospatial data for land cover mapping</h4><p>Mohammad Mardani, Hossein Mardani, Lorenzo De Simone, Samuel Varas, <strong>Naoki Kita</strong>, Takafumi Saito </p><p class="venue">Remote Sensing, Vol.11, No.16, 1907 (2019) <a href="https://doi.org/10.3390/rs11161907">DOI</a></p></li>
+              <li><h4>Magic sheets: visual cryptography with common shares</h4><p><strong>Naoki Kita</strong>, Kazunori Miyata</p><p class="venue">Computational Visual Media, Vol.4, No.2, pp.185--195 (2018) <a href="https://dx.doi.org/10.1007/s41095-018-0108-x">DOI</a></p></li>
+              <li><h4>Aesthetic rating and color suggestion for color palettes</h4><p><strong>Naoki Kita</strong>, Kazunori Miyata</p><p class="venue">Computer Graphics Forum, Vol.35, No.7, pp.127--136 (2016) <a href="https://dx.doi.org/10.1111/cgf.13010">DOI</a></p></li>
+              <li><h4>Multi-class anisotropic blue noise sampling for discrete element pattern generation</h4><p><strong>Naoki Kita</strong>, Kazunori Miyata</p><p class="venue">The Visual Computer, Springer, Vol.32, No.6, pp.1035--1044 (2016) <a href="https://dx.doi.org/10.1007/s00371-016-1248-6">DOI</a></p></li>
+            </ol>
+          </details>
+          <details>
+            <summary>Domestic Journals<span class="micro">5</span></summary>
+            <ol class="publist" lang="ja">
+              <li><h4>模様の連続性を担保した包装紙デザインの自動生成</h4><p>菅原万梨夏, 田村崚, <strong>北直樹</strong>, 斎藤隆文</p><p class="venue">画像電子学会誌, Vol.50, No.3, pp.419--424 (2021) </p></li>
+              <li><h4>グラフィックデザインのためのセマンティクスを考慮した色候補生成</h4><p>玉置尚吾, <strong>北直樹</strong>, 斎藤隆文</p><p class="venue">画像電子学会誌, Vol.50, No.2, pp.277--283 (2021) </p></li>
+              <li><h4>モアレを用いた多彩な動き生成</h4><p>安部龍馬, <strong>北直樹</strong>, 斎藤隆文</p><p class="venue">画像電子学会誌, Vol.50, No.2, pp.265--271 (2021) </p></li>
+              <li><h4>没入的VRデータ可視化のための2次元プロットの球面マッピング</h4><p><strong>北直樹</strong>, Grégoire Cliquet, 宮田一乘</p><p class="venue">画像電子学会誌, Vol.47, No.4, pp.425--432 (2018) </p></li>
+              <li><h4>スパイダーヒーロー: 張力提示によるエンタテインメントVR</h4><p>石橋賢, Toni Da Luz, Remy Eynard, <strong>北直樹</strong>, 姜南, 瀬木宏, 寺田圭祐, 藤田恭平, 宮田一乘</p><p class="venue">映像情報メディア学会誌, Vol.66, No.1, pp.J11--J16 (2012) </p></li>
+            </ol>
+          </details>
+          <p class="morepub">Check out my complete list of publications on <a href="https://scholar.google.at/citations?hl=en&amp;user=_sCKWwoAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Google Scholar</a> or <a href="https://researchmap.jp/nkita/">researchmap</a>.</p>
         </section>
-
-        <!-- Invited Talks -->
-        <section class="mt-10">
-            <h2 class="font-bold text-xl md:text-2xl">Invited Talks</h2>
-            <ul class="list-disc ml-5">
-                <li>[2023.10.29] 配色デザインの新展望：CG分野と生成系AIの交錯から見える未来, 日本色彩学会 令和5年度研究会大会</li>
-                <li>[2022.03.15] Designing Patterns That Exploit Human Visual System, 2nd International Symposium on Intelligence Design (ISID 2022)</li>
+        <section class="section wrap record" id="activities">
+          <div class="section-head">
+            <h2>Academic activities</h2>
+          </div>
+          <details>
+            <summary>Invited Talks<span class="micro">2</span></summary>
+            <ul class="activity-list dated-list">
+              <li lang="ja"><time datetime="2023-10-29">2023.10.29</time> <span>配色デザインの新展望：CG分野と生成系AIの交錯から見える未来, 日本色彩学会 令和5年度研究会大会</span></li>
+              <li><time datetime="2022-03-15">2022.03.15</time> <span>Designing Patterns That Exploit Human Visual System, 2nd International Symposium on Intelligence Design (ISID 2022)</span></li>
             </ul>
-        </section>
-
-        <!-- Awards -->
-        <section class="mt-10">
-            <h2 class="font-bold text-xl md:text-2xl">Awards</h2>
-
-            <ul class="list-disc ml-5">
-                <li>[2025.07] CGI 2025 Best Paper Award</li>
-                <li>[2023.12] NICOGRAPH 2023 NICOGRAPH賞</li>
-                <li>[2022.11] NICOGRAPH 2022 NICOGRAPH賞</li>
-                <li>[2022.11] NICOGRAPH 2022 優秀論文賞（ショートペーパー）</li>
-                <li>[2021.06] Visual Computing 2020 (VC2020) 優秀研究発表賞</li>
-                <li>[2019.03] 北陸先端科学技術大学院大学 博士後期課程 優秀修了者賞</li>
-                <li>[2018.02] JAIST World Conference 2018 Excellent Poster Award</li>
-                <li>[2016.03] Outstanding Poster Award, JAIST HLD International Symposium</li>
-                <li>[2011.03] 北陸先端科学技術大学院大学 博士前期課程 優秀修了者賞</li>
-                <li>[2011.03] 第10回NICOGRAPH春季大会 最優秀論文賞</li>
-                <li>[2009.02] 第15回 学生CGコンテスト インタラクティブ部門 優秀賞</li>
+          </details>
+          <details>
+            <summary>Awards<span class="micro">12</span></summary>
+            <ul class="activity-list dated-list award-dates">
+              <li><time datetime="2026-11">2026.11</time> <span>NICOGRAPH 2026 Best Poster Award</span></li>
+              <li><time datetime="2025-07">2025.07</time> <span>CGI 2025 Best Paper Award</span></li>
+              <li lang="ja"><time datetime="2023-12">2023.12</time> <span>NICOGRAPH 2023 NICOGRAPH賞</span></li>
+              <li lang="ja"><time datetime="2022-11">2022.11</time> <span>NICOGRAPH 2022 NICOGRAPH賞</span></li>
+              <li lang="ja"><time datetime="2022-11">2022.11</time> <span>NICOGRAPH 2022 優秀論文賞（ショートペーパー）</span></li>
+              <li lang="ja"><time datetime="2021-06">2021.06</time> <span>Visual Computing 2020 (VC2020) 優秀研究発表賞</span></li>
+              <li lang="ja"><time datetime="2019-03">2019.03</time> <span>北陸先端科学技術大学院大学 博士後期課程 優秀修了者賞</span></li>
+              <li><time datetime="2018-02">2018.02</time> <span>JAIST World Conference 2018 Excellent Poster Award</span></li>
+              <li><time datetime="2016-03">2016.03</time> <span>Outstanding Poster Award, JAIST HLD International Symposium</span></li>
+              <li lang="ja"><time datetime="2011-03">2011.03</time> <span>北陸先端科学技術大学院大学 博士前期課程 優秀修了者賞</span></li>
+              <li lang="ja"><time datetime="2011-03">2011.03</time> <span>第10回NICOGRAPH春季大会 最優秀論文賞</span></li>
+              <li lang="ja"><time datetime="2009-02">2009.02</time> <span>第15回 学生CGコンテスト インタラクティブ部門 優秀賞</span></li>
             </ul>
-        </section>
-
-        <!-- Funding Sources -->
-        <section class="mt-10">
-            <h2 class="font-bold text-xl md:text-2xl">Funding Sources</h2>
-
-            <ul class="list-disc ml-5">
-                <li>International Information Science Foundation, GRANT No. 2024.1.2.191</li>
-                <li>JSPS Grant-in-Aid for Young Scientists, Apr 2020 - Mar 2023</li>
-                <li>JSPS Grant-in-Aid for Research Activity Start-up, Aug 2019 - Mar 2021</li>
-                <li>JAIST Research Grant (Fundamental Research) 2018, Jul 2018 - Mar 2019</li>
-                <li>JSPS Fellowship for Young Scientists (DC2), Apr 2017 - Mar 2019</li>
-                <li>JAIST Grant for Off-Campus Research, Feb 2017 - Nov 2017</li>
-                <li>JAIST Doctoral Research Fellowship (DRF), Apr 2016 - Mar 2017</li>
-                <li>The Exploratory IT Human Resources Project (THE MITOH Program), Information Technology Promotion Agency Japan (IPA), Feb 2012 - Aug 2012</li>
+          </details>
+          <details>
+            <summary>Funding Sources<span class="micro">9</span></summary>
+            <ul class="activity-list dated-list funding-periods">
+              <li><span class="period"><time datetime="2026-04">2026.04</time> – <time datetime="2029-03">2029.03</time></span> <span>JSPS Grant-in-Aid for Early-Career Scientists (26K21308)</span></li>
+              <li><span>International Information Science Foundation, GRANT No. 2024.1.2.191</span></li>
+              <li><span class="period"><time datetime="2020-04">2020.04</time> – <time datetime="2023-03">2023.03</time></span> <span>JSPS Grant-in-Aid for Young Scientists</span></li>
+              <li><span class="period"><time datetime="2019-08">2019.08</time> – <time datetime="2021-03">2021.03</time></span> <span>JSPS Grant-in-Aid for Research Activity Start-up</span></li>
+              <li><span class="period"><time datetime="2018-07">2018.07</time> – <time datetime="2019-03">2019.03</time></span> <span>JAIST Research Grant (Fundamental Research) 2018</span></li>
+              <li><span class="period"><time datetime="2017-04">2017.04</time> – <time datetime="2019-03">2019.03</time></span> <span>JSPS Fellowship for Young Scientists (DC2)</span></li>
+              <li><span class="period"><time datetime="2017-02">2017.02</time> – <time datetime="2017-11">2017.11</time></span> <span>JAIST Grant for Off-Campus Research</span></li>
+              <li><span class="period"><time datetime="2016-04">2016.04</time> – <time datetime="2017-03">2017.03</time></span> <span>JAIST Doctoral Research Fellowship (DRF)</span></li>
+              <li><span class="period"><time datetime="2012-02">2012.02</time> – <time datetime="2012-08">2012.08</time></span> <span>The Exploratory IT Human Resources Project (THE MITOH Program), Information Technology Promotion Agency Japan (IPA)</span></li>
             </ul>
+          </details>
         </section>
-    </div>
-
-    <footer class="mt-20 border-t py-5 text-center">
-        <p class="text-gray-600">Copyright &copy; Naoki Kita All rights reserved.</p>
+      </div>
+    </main>
+    <footer class="frame">
+      <span>Copyright © Naoki Kita All rights reserved.</span>
     </footer>
-  
-    <script>
-        document.querySelector('.toggle-publications').addEventListener('click', function() {
-            this.querySelector('.toggle').classList.toggle('show');
-            document.querySelectorAll('.publication-content').forEach(el => el.classList.toggle('show'));
-        });
-    </script>
-</body>
-
+    <dialog aria-label="Enlarged research figure" class="figure-view">
+      <form method="dialog">
+        <button autofocus="" type="submit">Close image</button>
+      </form>
+      <img alt="" class="enlarged"/>
+    </dialog>
+  </body>
 </html>

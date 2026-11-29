@@ -1,81 +1,100 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="title" content="Color Palettes">
-<title>Color Palettes</title>
-<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-38577526-1"></script>
-<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'UA-38577526-1');</script>
-</head>
-<body class="antialiased font-sans">
-
-<div class="container mx-auto p-5">
-
-  <div class="text-center">
-      <h2 class="text-3xl font-bold">Aesthetic Rating and Color Suggestion for Color Palettes</h2>
-      <div class="flex justify-center text-lg mt-3 space-x-4"> 
-        <div><a href="http://naokita.xyz" class="text-blue-600">Naoki Kita</a><sup>†</sup></div>
-        <div><a href="http://www.jaist.ac.jp/~miyata/">Kazunori Miyata</a><sup>†</sup></div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <title>Aesthetic Rating and Color Suggestion for Color Palettes · Naoki Kita</title>
+    <meta content="Naoki Kita, Shinshu University. Computational design, fabrication and geometric puzzle design." name="description"/>
+    <link href="../../assets/site.css" rel="stylesheet"/>
+    <script defer="" src="../../assets/figures.js"></script>
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-38577526-1"></script>
+    <script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'UA-38577526-1');</script>
+  </head>
+  <body class="edition ledger detail ledger-2026 option-standard" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="frame">
+        <a class="identity" href="../../index.html"><i aria-hidden="true" class="sign"></i>Research portfolio</a>
+        <nav aria-label="Site navigation">
+          <a href="../../index.html#projects">Projects</a>
+          <a href="../../index.html#publications">Publications</a>
+          <a href="../../index.html#activities">Activities</a>
+        </nav>
       </div>
-      <ul class="text-center affiliation text-lg">
-        <li><sup>†</sup> Japan Advanced Institute of Science and Technology</li>
-      </ul>
-      <p class="mt-3">Pacific Graphics 2016</p>
-      <img src="teaser.png" alt="teaser image" class="mt-5 mx-auto w-full h-auto" loading="lazy">
-  </div>
-
-  <div>
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Abstract</h2>
-      <span class="text-lg mt-3 block">
-        A model to rate color combinations that considers human aesthetic preferences is proposed. The proposed method does not assume that a color palette has a specific number of colors, i.e., input is not restricted to a two-, three-, or five-color palettes. We extract features from a color palette whose size does not depend on the number of colors in the palette. The proposed rating prediction model is trained using a human color preference dataset. The model allows a user to extend a color palette, e.g., from three colors to five or seven colors, while retaining color harmony. In addition, we present a color search scheme for a given palette and a customized version of the proposed model for a specific color tone. We demonstrate that the proposed model can also be applied to various palette-based applications.
-      </span>
-    </section>
-
-    <section class="mt-10">
-        <h2 class="text-2xl font-bold">Results</h2>
-        <div class="mt-5">
-          <img src="results/palette_expansion.png" alt="Palette Expansion" class="w-full h-auto" loading="lazy">
+    </header>
+    <main class="frame paper" id="main">
+      <nav aria-label="Breadcrumb" class="crumb">
+        <a href="../../index.html#projects">Research Projects</a>
+      </nav>
+      <header class="paper-title">
+        <p class="paper-venue">Computer Graphics Forum (Pacific Graphics 2016)</p>
+        <h1>Aesthetic Rating and Color Suggestion for Color Palettes</h1>
+        <div class="paper-info">
+          <div>
+            <div>
+              <a href="../../index.html">Naoki Kita</a>
+              <sup>†</sup>
+            </div>
+            <div>
+              <a href="http://www.jaist.ac.jp/~miyata/">Kazunori Miyata</a>
+              <sup>†</sup>
+            </div>
+          </div>
+          <ul>
+            <li><sup>†</sup> Japan Advanced Institute of Science and Technology</li>
+          </ul>
+          <p>Pacific Graphics 2016</p>
         </div>
-        <div class="mt-5">
-          <img src="results/2d_pattern_coloring.png" alt="2D Pattern Coloring" class="w-full h-auto" loading="lazy">
+      </header>
+      <figure class="mount">
+        <a aria-label="Enlarge image: Color palettes and recolored floral patterns" class="enlarge" href="teaser.png"><img alt="Color palettes and recolored floral patterns" decoding="async" height="213" loading="eager" src="../../assets/media/ColorPalette-teaser.webp" width="1440"/></a>
+      </figure>
+      <section class="paper-section">
+        <h2>Abstract</h2>
+        <div class="paper-body">
+          <p>A model to rate color combinations that considers human aesthetic preferences is proposed. The proposed method does not assume that a color palette has a specific number of colors, i.e., input is not restricted to a two-, three-, or five-color palettes. We extract features from a color palette whose size does not depend on the number of colors in the palette. The proposed rating prediction model is trained using a human color preference dataset. The model allows a user to extend a color palette, e.g., from three colors to five or seven colors, while retaining color harmony. In addition, we present a color search scheme for a given palette and a customized version of the proposed model for a specific color tone. We demonstrate that the proposed model can also be applied to various palette-based applications.</p>
         </div>
-        <div class="mt-5">
-          <img src="results/product_color_design_exploration.png" alt="Product Color Design Exploration" class="w-full h-auto" loading="lazy">
+      </section>
+      <section class="paper-section" id="results">
+        <h2>Results</h2>
+        <div class="paper-body">
+          <figure class="mount">
+            <a aria-label="Enlarge image: Palette Expansion" class="enlarge" href="results/palette_expansion.png"><img alt="Palette Expansion" decoding="async" height="628" loading="lazy" src="../../assets/media/ColorPalette-palette_expansion.webp" width="1386"/></a>
+          </figure>
+          <figure class="mount">
+            <a aria-label="Enlarge image: 2D Pattern Coloring" class="enlarge" href="results/2d_pattern_coloring.png"><img alt="2D Pattern Coloring" decoding="async" height="499" loading="lazy" src="../../assets/media/ColorPalette-2d_pattern_coloring.webp" width="1440"/></a>
+          </figure>
+          <figure class="mount">
+            <a aria-label="Enlarge image: Product Color Design Exploration" class="enlarge" href="results/product_color_design_exploration.png"><img alt="Product Color Design Exploration" decoding="async" height="472" loading="lazy" src="../../assets/media/ColorPalette-product_color_design_exploration.webp" width="1440"/></a>
+          </figure>
+          <figure class="mount">
+            <a aria-label="Enlarge image: Product Color Design Exploration" class="enlarge" href="results/product_color_variations.png"><img alt="Product Color Design Exploration" decoding="async" height="600" loading="lazy" src="../../assets/media/ColorPalette-product_color_variations.webp" width="1290"/></a>
+          </figure>
+          <figure class="mount">
+            <a aria-label="Enlarge image: Recoloring" class="enlarge" href="results/recoloring.png"><img alt="Recoloring" decoding="async" height="332" loading="lazy" src="../../assets/media/ColorPalette-recoloring.webp" width="1280"/></a>
+          </figure>
         </div>
-        <div class="mt-5">
-          <img src="results/product_color_variations.png" alt="Product Color Design Exploration" class="w-full h-auto" loading="lazy">
+      </section>
+      <section class="paper-section">
+        <h2>Links</h2>
+        <div class="paper-body">
+          <ul>
+            <li><a href="https://dx.doi.org/10.1111/cgf.13010">DOI</a></li>
+            <li><a href="ColorPalette_pg2016.pdf">Paper (Author's version, 11.6 MB)</a></li>
+            <li><a href="ColorPalette_pg2016_supplemental_material.pdf">Supplemental Material (487 KB)</a></li>
+          </ul>
         </div>
-        <div class="mt-5">
-          <img src="results/recoloring.png" alt="Recoloring" class="w-full h-auto" loading="lazy">
+      </section>
+      <section class="paper-section">
+        <h2>Acknowledgements</h2>
+        <div class="paper-body">
+          <p>This work was supported by JSPS KAKENHI Grant number 16K12433.</p>
         </div>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Links</h2>
-      <span class="text-lg mt-3 block">
-        <ul>
-          <li><a href="https://dx.doi.org/10.1111/cgf.13010" class="text-blue-600">DOI</a></li>
-          <li><a href="ColorPalette_pg2016.pdf" class="text-blue-600">Paper (Author's version, 11.6 MB)</a></li>
-          <li><a href="ColorPalette_pg2016_supplemental_material.pdf" class="text-blue-600">Supplemental Material (487 KB)</a></li>
-        </ul>
-      </span>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Acknowledgements</h2>
-      <span class="text-lg mt-3 block">
-        This work was supported by JSPS KAKENHI Grant number 16K12433.
-      </span>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Bibtex</h2>
-      <span class="text-lg mt-3 block">
-        <pre>
+      </section>
+      <section class="paper-section">
+        <h2>Bibtex</h2>
+        <div class="paper-body">
+          <pre>
 @article{Kita:PG2016,
   title = {Aesthetic Rating and Color Suggestion for Color Palettes},
   author = {Kita, Naoki and Miyata, Kazunori},
@@ -90,13 +109,18 @@
   doi = {10.1111/cgf.13010},
 }
         </pre>
-      </span>
-    </section>
-  </div>
-
-</div>
-<footer class="mt-20 border-t py-5 text-center">
-<p class="text-gray-600">Copyright &copy; Naoki Kita All rights reserved.</p>
-</footer>
-</body>
+        </div>
+      </section>
+      <a class="return" href="../../index.html#project-ColorPalette">All research projects</a>
+    </main>
+    <dialog aria-label="Enlarged research figure" class="figure-view">
+      <form method="dialog">
+        <button autofocus="" type="submit">Close image</button>
+      </form>
+      <img alt="" class="enlarged"/>
+    </dialog>
+    <footer class="frame">
+      <span>Copyright © Naoki Kita All rights reserved.</span>
+    </footer>
+  </body>
 </html>

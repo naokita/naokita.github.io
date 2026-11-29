@@ -1,74 +1,94 @@
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="title" content="Element Pattern">
-<title>Element Pattern</title>
-<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-38577526-1"></script>
-<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'UA-38577526-1');</script>
-</head>
-<body class="antialiased font-sans">
-
-<div class="container mx-auto p-5">
-
-  <div class="text-center">
-      <h2 class="text-3xl font-bold">Multi-class Anisotropic Blue Noise Sampling for Discrete Element Pattern Generation</h2>
-      <div class="flex justify-center text-lg mt-3 space-x-4"> 
-        <div><a href="http://naokita.xyz" class="text-blue-600">Naoki Kita</a><sup>†</sup></div>
-        <div><a href="http://www.jaist.ac.jp/~miyata/">Kazunori Miyata</a><sup>†</sup></div>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport"/>
+    <title>Multi-class Anisotropic Blue Noise Sampling for Discrete Element Pattern Generation · Naoki Kita</title>
+    <meta content="Naoki Kita, Shinshu University. Computational design, fabrication and geometric puzzle design." name="description"/>
+    <link href="../../assets/site.css" rel="stylesheet"/>
+    <script defer="" src="../../assets/figures.js"></script>
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-38577526-1"></script>
+    <script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());gtag('config', 'UA-38577526-1');</script>
+  </head>
+  <body class="edition ledger detail ledger-2026 option-standard" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="frame">
+        <a class="identity" href="../../index.html"><i aria-hidden="true" class="sign"></i>Research portfolio</a>
+        <nav aria-label="Site navigation">
+          <a href="../../index.html#projects">Projects</a>
+          <a href="../../index.html#publications">Publications</a>
+          <a href="../../index.html#activities">Activities</a>
+        </nav>
       </div>
-      <ul class="text-center affiliation text-lg">
-        <li><sup>†</sup> Japan Advanced Institute of Science and Technology</li>
-      </ul>
-      <p class="mt-3">CGI 2016</p>
-      <img src="teaser.png" alt="teaser image" class="mt-5 mx-auto w-full h-auto" loading="lazy">
-  </div>
-
-  <div>
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Abstract</h2>
-      <span class="text-lg mt-3 block">
-        We present an element placement method for generating patterns containing "discrete elements". By extending various blue noise sampling methods, we propose a visually uniform distribution of multi-class elements. Our method also supports tileable aperiodic distribution. Instead of actual elements, for fast calculation, we use a circular or elliptic disk as a proxy of an element when checking conflicts with nearby elements during the distribution process. The nature of our results is comparable to swatches in books, which shows that our method is capable of generating visually appealing swatches for a set of elements. The user study showed that our method outperformed state-of-the-art discrete element texture synthesis approaches in terms of pattern visual quality.
-      </span>
-    </section>
-
-    <section class="mt-10">
-        <h2 class="text-2xl font-bold">Results</h2>
-        <div class="mt-5">
-          <img src="results/clips.png" alt="Palette Expansion" class="w-full h-auto" loading="lazy">
+    </header>
+    <main class="frame paper" id="main">
+      <nav aria-label="Breadcrumb" class="crumb">
+        <a href="../../index.html#projects">Research Projects</a>
+      </nav>
+      <header class="paper-title">
+        <p class="paper-venue">The Visual Computer (CGI'16)</p>
+        <h1>Multi-class Anisotropic Blue Noise Sampling for Discrete Element Pattern Generation</h1>
+        <div class="paper-info">
+          <div>
+            <div>
+              <a href="../../index.html">Naoki Kita</a>
+              <sup>†</sup>
+            </div>
+            <div>
+              <a href="http://www.jaist.ac.jp/~miyata/">Kazunori Miyata</a>
+              <sup>†</sup>
+            </div>
+          </div>
+          <ul>
+            <li><sup>†</sup> Japan Advanced Institute of Science and Technology</li>
+          </ul>
+          <p>CGI 2016</p>
         </div>
-        <div class="mt-5">
-          <img src="results/textures.png" alt="Various Textures" class="w-full h-auto" loading="lazy">
+      </header>
+      <figure class="mount">
+        <a aria-label="Enlarge image: Scattered leaves and flowers arranged into a pattern" class="enlarge" href="teaser.png"><img alt="Scattered leaves and flowers arranged into a pattern" decoding="async" height="187" loading="eager" src="../../assets/media/ElementPattern-teaser.webp" width="1440"/></a>
+      </figure>
+      <section class="paper-section">
+        <h2>Abstract</h2>
+        <div class="paper-body">
+          <p>We present an element placement method for generating patterns containing "discrete elements". By extending various blue noise sampling methods, we propose a visually uniform distribution of multi-class elements. Our method also supports tileable aperiodic distribution. Instead of actual elements, for fast calculation, we use a circular or elliptic disk as a proxy of an element when checking conflicts with nearby elements during the distribution process. The nature of our results is comparable to swatches in books, which shows that our method is capable of generating visually appealing swatches for a set of elements. The user study showed that our method outperformed state-of-the-art discrete element texture synthesis approaches in terms of pattern visual quality.</p>
         </div>
-        <div class="mt-5">
-          <img src="results/comparison.png" alt="Comparison with Maya's XGen" class="w-full h-auto" loading="lazy">
+      </section>
+      <section class="paper-section" id="results">
+        <h2>Results</h2>
+        <div class="paper-body">
+          <figure class="mount">
+            <a aria-label="Enlarge image: Pattern composed of multicolored paper clips" class="enlarge" href="results/clips.png"><img alt="Pattern composed of multicolored paper clips" decoding="async" height="339" loading="lazy" src="../../assets/media/ElementPattern-clips.webp" width="1440"/></a>
+          </figure>
+          <figure class="mount">
+            <a aria-label="Enlarge image: Various Textures" class="enlarge" href="results/textures.png"><img alt="Various Textures" decoding="async" height="262" loading="lazy" src="../../assets/media/ElementPattern-textures.webp" width="1440"/></a>
+          </figure>
+          <figure class="mount">
+            <a aria-label="Enlarge image: Comparison with Maya's XGen" class="enlarge" href="results/comparison.png"><img alt="Comparison with Maya's XGen" decoding="async" height="688" loading="lazy" src="../../assets/media/ElementPattern-comparison.webp" width="1440"/></a>
+          </figure>
         </div>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Links</h2>
-      <span class="text-lg mt-3 block">
-        <ul>
-          <li><a href="https://dx.doi.org/10.1007/s00371-016-1248-6" class="text-blue-600">DOI</a></li>
-          <li><a href="supplemental.pdf" class="text-blue-600">Supplemental Material (16.1 MB)</a></li>
-        </ul>
-      </span>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Acknowledgements</h2>
-      <span class="text-lg mt-3 block">
-        This work was supported by JSPS KAKENHI Grant number 16K12433.
-      </span>
-    </section>
-
-    <section class="mt-10">
-      <h2 class="text-2xl font-bold">Bibtex</h2>
-      <span class="text-lg mt-3 block">
-        <pre>
+      </section>
+      <section class="paper-section">
+        <h2>Links</h2>
+        <div class="paper-body">
+          <ul>
+            <li><a href="https://dx.doi.org/10.1007/s00371-016-1248-6">DOI</a></li>
+            <li><a href="supplemental.pdf">Supplemental Material (16.1 MB)</a></li>
+            <li><a href="https://link.springer.com/content/pdf/10.1007/s00371-016-1248-6.pdf">Publisher PDF</a></li>
+          </ul>
+        </div>
+      </section>
+      <section class="paper-section">
+        <h2>Acknowledgements</h2>
+        <div class="paper-body">
+          <p>This work was supported by JSPS KAKENHI Grant number 16K12433.</p>
+        </div>
+      </section>
+      <section class="paper-section">
+        <h2>Bibtex</h2>
+        <div class="paper-body">
+          <pre>
 @article{Kita:CGI2016,
   title = {Multi-class anisotropic blue noise sampling for discrete element pattern generation},
   author = {Kita, Naoki and Miyata, Kazunori},
@@ -82,13 +102,18 @@
   doi = {10.1007/s00371-016-1248-6},
 }
         </pre>
-      </span>
-    </section>
-  </div>
-
-</div>
-<footer class="mt-20 border-t py-5 text-center">
-<p class="text-gray-600">Copyright &copy; Naoki Kita All rights reserved.</p>
-</footer>
-</body>
+        </div>
+      </section>
+      <a class="return" href="../../index.html#project-ElementPattern">All research projects</a>
+    </main>
+    <dialog aria-label="Enlarged research figure" class="figure-view">
+      <form method="dialog">
+        <button autofocus="" type="submit">Close image</button>
+      </form>
+      <img alt="" class="enlarged"/>
+    </dialog>
+    <footer class="frame">
+      <span>Copyright © Naoki Kita All rights reserved.</span>
+    </footer>
+  </body>
 </html>
